@@ -1,0 +1,12 @@
+{
+  "name": "setu_shared",
+  "version": "1.0.0",
+  "description": "Shared utilities, components, and constants for SETU mobile apps",
+  "main": "index.js",
+  "keywords": ["setu", "farmer", "shared"],
+  "license": "ISC",
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}
